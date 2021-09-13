@@ -2,8 +2,8 @@
 
 ## [Python](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/Python)
 
-## JavaScript
+## [JavaScript](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/JavaScript)
 
-## Racket
+## [Racket](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/Racket)
 
-## Matlab/Octave
+## [Matlab/Octave](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/Matlab)
