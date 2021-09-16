@@ -1,0 +1,10 @@
+# All Referenced Material
+
+## Python
+
+### [Week 1](#journal-entry---first-weekseptember-13th-to-september-17th-2021)
+  * [Enumerate Function](https://docs.python.org/3/library/functions.html#enumerate)
+  * [`del` Keyword](https://docs.python.org/3/tutorial/datastructures.html#the-del-statement)
+  * [PyTest](https://docs.pytest.org/en/6.2.x/getting-started.html#create-your-first-test)
+  * [XUnit](https://xunit.net/#documentation)
+  * [PyTest Setup and Teardown Functions](https://docs.pytest.org/en/6.2.x/xunit_setup.html)
