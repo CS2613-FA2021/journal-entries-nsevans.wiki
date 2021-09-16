@@ -1,9 +1,10 @@
 ## Table of Contents
-* [Journal Entry - First Week](#journal-entry---first-weekseptember-13th-to-september-17th-2021)
+* [Journal Entry - First Week](#journal-entry---first-week)
 * [Referenced Material](#referenced-material)
 ---
 
-## Journal Entry - First Week<br><br><sup><sup>September 13th to September 17th, 2021</sup></sup>
+## Journal Entry - First Week<sup><sup>
+<sup>September 13th to September 17th, 2021</sup>
 
 I've already had a few years of experience with python so most things were easy to get started, but there's always new things to learn when it comes to programming and I've learned a couple of new python tools while working on this first assignment. I'll go over what new tools I've learned further down into this week's journal entry. 
 
