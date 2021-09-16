@@ -1,5 +1,3 @@
-# All Referenced Material
-
 ## Python
 
 ### [Week 1](#journal-entry---first-weekseptember-13th-to-september-17th-2021)
