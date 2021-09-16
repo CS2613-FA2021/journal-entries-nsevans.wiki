@@ -1,5 +1,5 @@
 ## Table of Contents
-* [Journal Entry - First Week](#journal-entry---first-week)
+* [Journal Entry - First Week](#journal-entry---first-weekseptember-13th-to-september-17th-2021)
 * [Referenced Material](#referenced-material)
 ---
 
@@ -24,6 +24,9 @@ Now onto the python tools that I've learned this week:
 ---
 
 ## Referenced Material
+
+#### Go [here](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/Referenced-Material) for all referenced material.
+
 ### Week 1
   * [Enumerate Function](https://docs.python.org/3/library/functions.html#enumerate)
   * [`del` Keyword](https://docs.python.org/3/tutorial/datastructures.html#the-del-statement)
