@@ -17,3 +17,10 @@
   * [XKCD Python Import](https://imgs.xkcd.com/comics/python.png)
   * [pip](https://www.w3schools.com/python/python_pip.asp)
   * [PyPi](https://pypi.org/)
+
+### [Week 3](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/Python#journal-entry---third-week)
+  * [`map` Function](https://www.w3schools.com/python/ref_func_map.asp)
+  * [Iterables](https://www.pythonlikeyoumeanit.com/Module2_EssentialsOfPython/Iterables.html)
+  * [Python's Four Paradigms](https://opensource.com/article/19/10/python-programming-paradigms)
+  * [Compiled and Interpreted Language](https://nedbatchelder.com/blog/201803/is_python_interpreted_or_compiled_yes.html)
+  * [Memory Management](https://docs.python.org/3/c-api/memory.html)
