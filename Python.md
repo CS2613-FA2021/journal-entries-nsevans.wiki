@@ -3,6 +3,10 @@
 * [Journal Entry - Second Week](#journal-entry---second-week)
   * [Syntax & Semantics](#syntax--semantics)
   * [Data Structures & Libraries](#data-structures--libraries)
+* [Journal Entry - Third Week](#journal-entry---third-week)
+  * [Supported Paradigms](#supported-paradigms)
+  * [Under The Hood](#under-the-hood)
+  * [What is Python Good for?](#what-is-python-good-for)
 * [Referenced Material](#referenced-material)
 ---
 
@@ -72,6 +76,52 @@ Using Python package installers like [pip](https://www.w3schools.com/python/pyth
 
 ---
 
+## Journal Entry - Third Week
+<sup>September 27th to October 1st, 2021</sup>
+
+This week I finished up the final part of the assignment, only running into a few issues along the way. Since Python is an Object Oriented Programming based language, I decided to take an OOP approach and create a Garden class to store all the information about a single garden. This made it easier in the future to access specific garden traits, rather than memorizing indexes of an array. 
+
+The only problem I had in this regard was trying to use the [`map` function](https://www.w3schools.com/python/ref_func_map.asp) to easily turn the array of garden data into a Garden, it wasn't a must, but if I could have gotten it to work properly it would have made the code look much neater. All I would have had to do to add add a new Garden to the list of gardens was:
+```python
+for(r in reader):
+    gardenData.append(map(Garden, r))
+```
+I couldn't get the data in `r` to map to the Garden object, so I went instead with:
+```python
+for(r in reader):
+    newGarden = Garden(r[0], r[1], r[2], r[3], r[4], r[5], r[6], r[7], r[8], r[9])
+    gardenData.append(newGarden)
+```
+which, as you can see, doesn't look nearly as good.
+
+I also ran into a problem with incrementing a variable inside of a for loop that is used in a for loop. I was trying to figure out a good way of reading in a acting on the input data and I originally had a for loop, looping through the data and every time I needed the next line while inside of the for loop I would increment `i` by 1.
+With this code:
+```python
+for i in range(1,6):
+    print(i)
+    i += 1
+```
+| What I expected to happen  	| What actually happened  	|
+|---				|---				|
+| > 1 <br> > 3 <br> > 5  	| > 1 <br> > 2 <br> > 3 <br> > 4 <br> > 5
+---
+I learned that for loops iterate over [iterables](https://www.pythonlikeyoumeanit.com/Module2_EssentialsOfPython/Iterables.html), instead of incrementing a counter, so increasing modifying `i' would have no affect.
+
+### Supported Paradigms
+Python is a very versatile language in the sense that it can be used for just about anything. Python tries to make [four different paradigms](https://opensource.com/article/19/10/python-programming-paradigms) available: object-oriented, imperative, functional, and procedural. 
+
+Python supports passing by value and passing by reference. For example if it is an integer or string it will be passed by value, where as a passing a mutable object would be to pass by reference.
+
+### Under The Hood
+In Python code is compiled into bytecode, like Java, where it is then executed via a VM instead of the CPU. However you never need to actually compile the code yourself, since Python compiles the files as they're needed. For this reason, Python is often referred to as an interpreted language, where as Java, a language that gets manually compiled and then run, is considered a compiled language, even though both compile to bytecode and are run through a VM. So Python is, in a sense, a [compiled and interpreted language](https://nedbatchelder.com/blog/201803/is_python_interpreted_or_compiled_yes.html).
+
+In Python, [memory is managed](https://docs.python.org/3/c-api/memory.html) in a private heap, which contains all of Python's objects and data structures, and it's all maintained by the Python memory manager. Python is created with C, so it has all of C's functions, at least behind the scenes.
+
+### What is Python Good for?
+To sum it up: Python is a general-purpose programming language, meaning it can be used for just about anything, from training a Machine Learning Model, to Web Development, to Data Analysis, plus it is a very easy programming language to begin with, given its keywords and attempt at being as readable as possible. Another reason why Python is such a great all around language is that it has a large community supporting it with an even larger amount of open source libraries and frameworks which makes application development of any kind, easier. Python is a tool that is simple enough for beginners to grasp and write their first bit of code, but also strong enough that it can be used to train Machine Learning Models and create advanced backends for websites.
+
+---
+
 ## Referenced Material
 
 #### Go [here](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/Referenced-Material) for all referenced material.
@@ -93,3 +143,10 @@ Using Python package installers like [pip](https://www.w3schools.com/python/pyth
   * [XKCD Python Import](https://imgs.xkcd.com/comics/python.png)
   * [pip](https://www.w3schools.com/python/python_pip.asp)
   * [PyPi](https://pypi.org/)
+
+### Week 3
+  * [`map` Function](https://www.w3schools.com/python/ref_func_map.asp)
+  * [Iterables](https://www.pythonlikeyoumeanit.com/Module2_EssentialsOfPython/Iterables.html)
+  * [Python's Four Paradigms](https://opensource.com/article/19/10/python-programming-paradigms)
+  * [Compiled and Interpreted Language](https://nedbatchelder.com/blog/201803/is_python_interpreted_or_compiled_yes.html)
+  * [Memory Management](https://docs.python.org/3/c-api/memory.html)
