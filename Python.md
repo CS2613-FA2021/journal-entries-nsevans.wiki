@@ -46,7 +46,7 @@ Python is designed to be a very readable language. One of the key ways python do
 |---	        			|---	        		|
 | `!list.Contains(value)`  		| `value not in list`  		|
 | `bool1 && !bool2`  	        	| `bool1 and not bool2`  	|
-| `number.GetType() == Integer`  	| 'type(number) is Integer	|
+| `number.GetType() == Integer`  	| `type(number) is Integer`	|
 | `obj1 == obj2`			| `obj1 is obj2`		|
 
 These keywords make the language easier to understand with fewer comments, as well as friendlier to anyone just learning the language. In the [Zen of Python](https://en.wikipedia.org/wiki/Zen_of_Python) there are 19 principles for writing Python programs which has probably been a large influence on how Python has continued to be developed as a highly readable language.
@@ -72,7 +72,7 @@ For libraries, Python is a wonderful language in the sense that you can `import`
 
 ![XKCD 353 - Python](https://imgs.xkcd.com/comics/python.png)
 
-Using Python package installers like [pip](https://www.w3schools.com/python/python_pip.asp), you can install packages from the Python Package Installer or [PyPi](https://pypi.org/).
+Using Python package installers like [pip](https://www.w3schools.com/python/python_pip.asp), you can install packages from the Python Package Installer ([PyPi](https://pypi.org/)).
 
 ---
 
