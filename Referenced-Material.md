@@ -24,3 +24,12 @@
   * [Python's Four Paradigms](https://opensource.com/article/19/10/python-programming-paradigms)
   * [Compiled and Interpreted Language](https://nedbatchelder.com/blog/201803/is_python_interpreted_or_compiled_yes.html)
   * [Memory Management](https://docs.python.org/3/c-api/memory.html)
+
+## JavaScript
+
+### [Week 4](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/JavaScript/#journal-entry---fourth-week)
+  * [Template Strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
+  * [Import and Export](https://www.sitepoint.com/understanding-module-exports-exports-node-js/)
+  * [ASI](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar#automatic_semicolon_insertion)
+  * [`const`, `let`, and `var`](https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/)
+  * [Conditional/Ternary Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
