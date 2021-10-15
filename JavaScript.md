@@ -1,6 +1,8 @@
 ## Table of Contents
 * [Journal Entry - Fourth Week](#journal-entry---fourth-week)
   * [Syntax & Semantics](#syntax--semantics)
+* [Journal Entry - Fifth Week](#journal-entry---fifth-week)
+  * [Supported Paradigms](#supported-paradigms)
 * [Referenced Material](#referenced-material)
 ---
 
@@ -75,6 +77,65 @@ The syntax of the ternary operator is: `(condition)? expressionIfTrue : expressi
 
 ---
 
+## Journal Entry - Fifth Week
+<sup>October 11th to October 15th, 2021</sup>
+
+This week I worked on and finished the matrix calculator. It was pretty straight forward, but I did run into some issues when it came to timing both the [synchronous and asynchronous](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing) functions. 
+
+Since addition is a very simple and quick operation for computers, timing synchronous and asynchronous calls didn't give much of a difference if any between the two functions, especially when the array size was so small. So, I created a function to generate a 2D array, given a row and column size, with random values allowing for even larger matrices to show off the difference in speed between the two functions. But even that wasn't enough, since, again, addition is a very quick operation.
+
+I tried a few other techniques for fun to see if I could speed up the methods. I tried to use the array method `reduce` to speed up the addition of a row of the matrix:
+```JavaScript
+array.reduce((a,b) => a + b);    vs       for(let i=0; i<array.length; i++)
+                                            variable += array[i];
+```
+In theory this should have sped up the calculation, but addition is a quick operation so the `for` loop was much quicker.
+
+The next trick I tried was using the array method `map` to create a list of promises, one for each row of the matrix:
+```JavaScript
+array = array2D.map(async (value) => return method(value));   vs    for(let i=0; i<array2D.length; i++)
+                                                                        array[i] = method(array2D[i]);
+```
+This again, wasn't always quicker, but it's good to have this method in my back pocket for future use.
+
+The last trick I wanted to try was using different types of `for` loops. JavaScript has three different [types of `for` loops](https://medium.com/swlh/javascripts-for-vs-for-in-vs-for-of-in-depth-a589feb88bdd):
+
+* `for`
+
+    This is the most known for loop with this format: `for([startingExpression]; [endingCondition]; [incrementingExpression])` where the `[startingExpression]` is used to access indexes in the array.
+
+* `for/in`
+
+    This `for` loop is used to enumerate through enumerable objects with this format `for([variable] in [object]). An example of this is Arrays, who's indexes can be enumerated, and Strings, who's characters can be enumerated.
+
+* `for/of`
+
+    This `for` loop is a new feature introduced in ES6 with this format: `for([variable] of [object])`. `for/of` loops iterate over iterable objects like Arrays and Strings, similar to `for/in` loops. One of it's cooler uses is [iterating over the parameters passed into a function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of#iterating_over_the_arguments_object):
+    ```JavaScript
+    (function() {
+        for(const arg in arguments) {
+            console.log(arg);
+        }
+    })('a', 'b', 'c');
+    ```
+
+When comparing the `for` and `for/in` loops, `for/in` loops seemed to have a slight increase in speed in this scenario, but nothing concrete that would speed up the synchronous or asynchronous function noticeably.
+
+### Supported Paradigms
+Just like almost any language, JavaScript supports multiple different paradigms, a couple of the more unique [paradigms it supports](https://ageek.dev/js-paradigms#javascript-supports-functional-programming) are:
+
+* **Prototype-Based Programming**
+
+    Prototype-Based programming is similar to Object-Oriented programming. It's emphasis leans more towards data, code reusability, and abstraction than it does on procedure. In Prototype-Based programming, objects aren't explicitly defined, but instead they are created by adding methods and parameters/properties to instances of other classes, since classes are mutable. Every prototype object in JavaScript has a prototype of it's own, so on and so forth, until an object has a `null` prototype.
+
+* **Event-Driven Programming**
+
+    Event-Driven programming is a paradigm which is controlled and determined by events like mouse clicks, timers, sensors, etc. This paradigm is mostly used within browsers as JavaScript is the main programming language used for the front end of websites. JavaScript uses [event handlers](https://developer.mozilla.org/en-US/docs/Web/Events/Event_handlers) to listen for events and perform actins based on those events.
+
+JavaScript also supports other paradigms like Functional programming and Object-Oriented programming.
+
+---
+
 ## Referenced Material
 
 #### Go [here](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/Referenced-Material) for all referenced material.
@@ -85,3 +146,10 @@ The syntax of the ternary operator is: `(condition)? expressionIfTrue : expressi
   * [ASI](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar#automatic_semicolon_insertion)
   * [`const`, `let`, and `var`](https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/)
   * [Conditional/Ternary Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
+
+### Week 2
+  * [Synchronous and Asynchronous](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing)
+  * [Types of `for` Loops](https://medium.com/swlh/javascripts-for-vs-for-in-vs-for-of-in-depth-a589feb88bdd)
+  * [`for/of` Loops](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of#iterating_over_the_arguments_object)
+  * [JavaScript's Supported Paradigms](https://ageek.dev/js-paradigms#javascript-supports-functional-programming)
+  * [Event Handlers](https://developer.mozilla.org/en-US/docs/Web/Events/Event_handlers)
