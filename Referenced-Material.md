@@ -33,3 +33,10 @@
   * [ASI](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar#automatic_semicolon_insertion)
   * [`const`, `let`, and `var`](https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/)
   * [Conditional/Ternary Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
+
+### [Week 5](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/JavaScript/#journal-entry---fifth-week)
+  * [Synchronous and Asynchronous](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing)
+  * [Types of `for` Loops](https://medium.com/swlh/javascripts-for-vs-for-in-vs-for-of-in-depth-a589feb88bdd)
+  * [`for/of` Loops](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of#iterating_over_the_arguments_object)
+  * [JavaScript's Supported Paradigms](https://ageek.dev/js-paradigms#javascript-supports-functional-programming)
+  * [Event Handlers](https://developer.mozilla.org/en-US/docs/Web/Events/Event_handlers)
