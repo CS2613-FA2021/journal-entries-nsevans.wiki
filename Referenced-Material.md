@@ -25,6 +25,8 @@
   * [Compiled and Interpreted Language](https://nedbatchelder.com/blog/201803/is_python_interpreted_or_compiled_yes.html)
   * [Memory Management](https://docs.python.org/3/c-api/memory.html)
 
+---
+
 ## JavaScript
 
 ### [Week 4](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/JavaScript/#journal-entry---fourth-week)
@@ -40,3 +42,10 @@
   * [`for/of` Loops](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of#iterating_over_the_arguments_object)
   * [JavaScript's Supported Paradigms](https://ageek.dev/js-paradigms#javascript-supports-functional-programming)
   * [Event Handlers](https://developer.mozilla.org/en-US/docs/Web/Events/Event_handlers)
+
+### [Week 6](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/JavaScript/#journal-entry---sixth-week)
+  * [Primitive Types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#primitive_values)
+  * [Objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#objects)
+  * Libraries: [jQuery](https://jquery.com/), [React](https://reactjs.org/), [Vue.js](https://vuejs.org/), [AngularJS](https://angularjs.org/)
+  * [Node.js](https://nodejs.org/en/)
+  * [Manage Memory](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
