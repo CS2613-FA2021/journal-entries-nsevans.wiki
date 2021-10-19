@@ -172,7 +172,7 @@ JavaScript has been around for a while, and thus, it has a long list of librarie
 * [Vue.js](https://vuejs.org/)
 * [AngularJS](https://angularjs.org/)
 
-### Under the Hood](#under-the-hood)
+### Under the Hood
 
 JavaScript is a scripting language, as it says in the name. JavaScript used to be something that could only be executed on a website in a browser until tools like [node.js](https://nodejs.org/en/) came along, which made JavaScript more versatile and gave it the ability to be used as an environment for server-side and network applications.
 
