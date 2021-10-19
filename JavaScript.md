@@ -3,6 +3,10 @@
   * [Syntax & Semantics](#syntax--semantics)
 * [Journal Entry - Fifth Week](#journal-entry---fifth-week)
   * [Supported Paradigms](#supported-paradigms)
+* [Journal Entry - Sixth Week](#journal-entry---sixth-week)
+  * [Data Structures & Libraries](#data-structures--libraries)
+  * [Under the Hood](#under-the-hood)
+  * [What is JavaScript Good for?](#what-is-javascript-good-for)
 * [Referenced Material](#referenced-material)
 ---
 
@@ -136,20 +140,73 @@ JavaScript also supports other paradigms like Functional programming and Object-
 
 ---
 
+## Journal Entry - Sixth Week
+<sup>October 18th to October 22nd, 2021</sup>
+
+This week I worked on and completed the final question of the assignment. I struggled at first while getting familiar with the XMLHTTPRequest, but once I was able to understand how it works, and create a function to handle all API calls, it was much easier. I didn't struggle with much else, and I was able to complete the final assignment fairly quickly, with some minor bug squashing along the way.
+
+### Data Structures & Libraries
+
+#### Data Structures
+
+JavaScript has built in data structures such it's [Primitive types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#primitive_values): 
+* Boolean: True or False
+* Null: The absence of any object value
+* Undefined: A variable with no assigned value
+* Number: Numbers between -(2^53-1) and 2^53-1
+* BigInt: Similar to the `long` data type, can have numbers larger than Number
+* String: Textual data encompassed in ""
+* Symbol: Unique primitive that can be used as the key of an Object
+
+Like many languages, JavaScript also has [objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#objects). In JavaScript, objects are like a collection of properties. Objects can be initialized with any number of properties, and new properties can be added later, and old ones can be removed. Object properties have two different types: data properties and accessor properties:
+* Data properties associate a key with a value.
+* Accessor properties associate keys with the `get` and `set` functions.
+
+Every JavaScript object is a mapping between these keys and values and data and accessor properties.
+
+#### Libraries
+
+JavaScript has been around for a while, and thus, it has a long list of libraries. Some of the most used libraries are for front-end web development and a couple that I've used in the past for that are:
+* [jQuery](https://jquery.com/)
+* [React](https://reactjs.org/)
+* [Vue.js](https://vuejs.org/)
+* [AngularJS](https://angularjs.org/)
+
+### Under the Hood](#under-the-hood)
+
+JavaScript is a scripting language, as it says in the name. JavaScript used to be something that could only be executed on a website in a browser until tools like [node.js](https://nodejs.org/en/) came along, which made JavaScript more versatile and gave it the ability to be used as an environment for server-side and network applications.
+
+JavaScript takes a hands off approach when it comes to allowing users to [manage memory](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management). It is done all automatically when objects are created and when they aren't needed anymore, similar to Java's garbage collection. Node.js also has extra options and flags, compared to JavaScript executed in a browser, for configuring and debugging problems with memory.
+
+Since JavaScript is a crucial part of web development, it fits together very nicely with HTML and CSS. JavaScript has it's document object that can access the DOM elements of an HTML file and manipulate them with ease.
+
+### What is JavaScript Good for?
+
+JavaScript is good for a lot of different applications, but it is mainly built for web applications, and it does that very well. With platforms like node.js, it gives JavaScript the ability to be used as server-side applications as well. It also has an extensive list of libraries that extend it's uses even further.
+
+---
+
 ## Referenced Material
 
 #### Go [here](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/Referenced-Material) for all referenced material.
 
-### Week 1
+### Week 4
   * [Template Strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
   * [Import and Export](https://www.sitepoint.com/understanding-module-exports-exports-node-js/)
   * [ASI](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar#automatic_semicolon_insertion)
   * [`const`, `let`, and `var`](https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/)
   * [Conditional/Ternary Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
 
-### Week 2
+### Week 5
   * [Synchronous and Asynchronous](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing)
   * [Types of `for` Loops](https://medium.com/swlh/javascripts-for-vs-for-in-vs-for-of-in-depth-a589feb88bdd)
   * [`for/of` Loops](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of#iterating_over_the_arguments_object)
   * [JavaScript's Supported Paradigms](https://ageek.dev/js-paradigms#javascript-supports-functional-programming)
   * [Event Handlers](https://developer.mozilla.org/en-US/docs/Web/Events/Event_handlers)
+
+### Week 6
+  * [Primitive Types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#primitive_values)
+  * [Objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#objects)
+  * Libraries: [jQuery](https://jquery.com/), [React](https://reactjs.org/), [Vue.js](https://vuejs.org/), [AngularJS](https://angularjs.org/)
+  * [Node.js](https://nodejs.org/en/)
+  * [Manage Memory](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
