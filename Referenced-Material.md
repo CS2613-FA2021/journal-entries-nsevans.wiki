@@ -49,3 +49,16 @@
   * Libraries: [jQuery](https://jquery.com/), [React](https://reactjs.org/), [Vue.js](https://vuejs.org/), [AngularJS](https://angularjs.org/)
   * [Node.js](https://nodejs.org/en/)
   * [Manage Memory](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
+
+## Racket
+
+### [Week 7](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/Racket/#journal-entry---seventh-week)
+  * [Primes and Squares](https://stackoverflow.com/questions/5811151/why-do-we-check-up-to-the-square-root-of-a-prime-number-to-determine-if-it-is-pr)
+  * [`foldl`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldl%29%29)
+  * [Racket](https://en.wikipedia.org/wiki/Racket_programming_language)
+  * [Modular Programming](https://en.wikipedia.org/wiki/Modular_programming)
+  * [Logic Programming](https://en.wikipedia.org/wiki/Logic_programming)
+  * [Meta Programming](https://en.wikipedia.org/wiki/Metaprogramming)
+  * [Reflective Programming](https://en.wikipedia.org/wiki/Reflective_programming)
+  * [Data Structures](https://beautifulracket.com/explainer/data-structures.html#structure-types)
+  * [`struct` Type](https://beautifulracket.com/explainer/data-structures.html#structure-types)
