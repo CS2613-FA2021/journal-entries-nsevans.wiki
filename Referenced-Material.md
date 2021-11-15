@@ -62,3 +62,13 @@
   * [Reflective Programming](https://en.wikipedia.org/wiki/Reflective_programming)
   * [Data Structures](https://beautifulracket.com/explainer/data-structures.html#structure-types)
   * [`struct` Type](https://beautifulracket.com/explainer/data-structures.html#structure-types)
+
+### [Week 8](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/Racket/#journal-entry---eight-week)
+  * [`X-expression`](https://docs.racket-lang.org/xml/index.html#%28tech._x._expression%29)
+  * [Lisp](https://en.wikipedia.org/wiki/Lisp_programming_language)
+  * [Compiled](https://docs.racket-lang.org/guide/performance.html)
+  * [`raco`](https://docs.racket-lang.org/raco/)
+  * [`raco make`](https://docs.racket-lang.org/guide/cmdline-tools.html#%28part._compile%29)
+  * [Garbage Collector](https://docs.racket-lang.org/guide/performance.html#%28part._gc-perf%29)
+  * [`weak-box`](https://docs.racket-lang.org/reference/weakbox.html#%28def._%28%28quote._~23~25kernel%29._make-weak-box%29%29)
+  * [`weak-box` example](https://docs.racket-lang.org/guide/performance.html#%28part._.Reachability._and._.Garbage._.Collection%29)
