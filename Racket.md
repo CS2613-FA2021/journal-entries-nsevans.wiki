@@ -3,6 +3,9 @@
   * [Syntax & Semantics](#syntax--semantics)
   * [Supported Paradigms](#supported-paradigms)
   * [Data Structures & Libraries](#data-structures--libraries)
+* [Journal Entry - Eight Week](#journal-entry---eight-week)
+  * [Under the Hood](#under-the-hood)
+  * [What is Racket Good For?](#what-is-racket-good-for)
 * [Referenced Material](#referenced-material)
 ---
 
@@ -83,6 +86,47 @@ A few of the other data structures of racket are:
 
 ---
 
+## Journal Entry - Eight Week
+<sup> November 15th to November 19th</sup>
+
+Over the reading week and this week I've worked on and finished up the last question of the Racket Assignment. I struggled initially with understanding how the [`X-expression`](https://docs.racket-lang.org/xml/index.html#%28tech._x._expression%29) structure type worked, but after some fiddling and playing around with the code I began to understand how structures in Racket worked. After that it was just a matter of properly parsing the xml files and doing the proper calculations.
+
+## Under the Hood
+
+Racket is a scripting language, descended from [Lisp](https://en.wikipedia.org/wiki/Lisp_programming_language). 
+
+Racket is [compiled](https://docs.racket-lang.org/guide/performance.html) into bytecode, although when run interactively, it's compiled automatically and on the fly. To compile racket, use [`raco`](https://docs.racket-lang.org/raco/) with the [`make`](https://docs.racket-lang.org/guide/cmdline-tools.html#%28part._compile%29) command, which compiles the bytecode into a file into a file with a .zo extension. When dealing with larger programs, compilation done before hand can greatly increase performance.
+
+Racket uses a [garbage collector](https://docs.racket-lang.org/guide/performance.html#%28part._gc-perf%29) for it's memory allocation and deallocation, which it does very quickly. Racket gives some control to the user for memory management, however must is done behind the scenes. Racket has two procedures called `make-weak-box`, and `weak-box-value`, which are the creator and accessor for a structure that is treated to differently by the garbage collector. The [`weak-box`](https://docs.racket-lang.org/reference/weakbox.html#%28def._%28%28quote._~23~25kernel%29._make-weak-box%29%29) struct is special to the garbage collector, since, if the garbage collector deems that the contents of the `weak-box` is only accessible via weak references, the `weak-box` is replaced with `#f`
+Example taken from [here](https://docs.racket-lang.org/guide/performance.html#%28part._.Reachability._and._.Garbage._.Collection%29):
+
+```Racket
+#lang racket
+(struct fish (weight color) #:transparent)
+(define f (fish 7 'blue))
+(define b (make-weak-box f))
+(printf "b has ~s\n" (weak-box-value b))
+(collect-garbage)
+(printf "b has ~s\n" (weak-box-value b))
+```
+The above code would print out:
+```Console
+b has #(struct:fish 7 blue)
+b has #(struct:fish 7 blue)
+```
+But, if we add `(set! f #f)`, before the `(collect-garbage) call, the above code would instead print out:
+```Console
+b has #(struct:fish 7 blue)
+b has #f
+```
+The second line is `b has #f` because the reference to the `f` variable no longer exists.
+
+## What is Racket Good For?
+
+In practical projects, Racket is probably not used very often. After having spent a few weeks writing in the language, I can see the allure of it, and it has it's uses as well. Since Racket was designed as a general-purpose programming language, it comes with many libraries for networking, web development, GUIs, logic programming and more, so it can be used just about any wear, the only problem with that though, is that it's not a very popular language with programmers or employers.
+
+---
+
 ## Referenced Material
 
 #### Go [here](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/Referenced-Material) for all referenced material.
@@ -97,3 +141,12 @@ A few of the other data structures of racket are:
   * [Reflective Programming](https://en.wikipedia.org/wiki/Reflective_programming)
   * [Data Structures](https://beautifulracket.com/explainer/data-structures.html#structure-types)
   * [`struct` Type](https://beautifulracket.com/explainer/data-structures.html#structure-types)
+### Week 8
+  * [`X-expression`](https://docs.racket-lang.org/xml/index.html#%28tech._x._expression%29)
+  * [Lisp](https://en.wikipedia.org/wiki/Lisp_programming_language)
+  * [Compiled](https://docs.racket-lang.org/guide/performance.html)
+  * [`raco`](https://docs.racket-lang.org/raco/)
+  * [`raco make`](https://docs.racket-lang.org/guide/cmdline-tools.html#%28part._compile%29)
+  * [Garbage Collector](https://docs.racket-lang.org/guide/performance.html#%28part._gc-perf%29)
+  * [`weak-box`](https://docs.racket-lang.org/reference/weakbox.html#%28def._%28%28quote._~23~25kernel%29._make-weak-box%29%29)
+  * [`weak-box` example](https://docs.racket-lang.org/guide/performance.html#%28part._.Reachability._and._.Garbage._.Collection%29)
