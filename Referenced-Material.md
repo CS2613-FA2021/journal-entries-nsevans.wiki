@@ -72,3 +72,19 @@
   * [Garbage Collector](https://docs.racket-lang.org/guide/performance.html#%28part._gc-perf%29)
   * [`weak-box`](https://docs.racket-lang.org/reference/weakbox.html#%28def._%28%28quote._~23~25kernel%29._make-weak-box%29%29)
   * [`weak-box` example](https://docs.racket-lang.org/guide/performance.html#%28part._.Reachability._and._.Garbage._.Collection%29)
+
+## Matlab
+
+### [Week 9](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/Matlab/#journal-entry---ninth-week)
+  * [Curve Fitting Toolbox](https://www.mathworks.com/help/curvefit/)
+  * Programming Paradigms
+    * [Functional Programming](https://en.wikipedia.org/wiki/Functional_programming)
+    * [Imperative Programming](https://en.wikipedia.org/wiki/Imperative_programming)
+    * [Procedural Programming](https://en.wikipedia.org/wiki/Procedural_programming)
+    * [Array Programming](https://en.wikipedia.org/wiki/Array_programming)
+  * [Data Types](https://www.mathworks.com/help/matlab/data-types.html)
+  * Data Structures
+    * [Structure Array](https://www.mathworks.com/help/matlab/ref/struct.html)
+    * [Cell Array](https://www.mathworks.com/help/matlab/cell-arrays.html)
+    * [Table](https://www.mathworks.com/help/matlab/ref/table.html)
+  * [Toolboxes](https://www.mathworks.com/help/thingspeak/matlab-toolbox-access.html)
