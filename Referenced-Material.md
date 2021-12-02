@@ -88,3 +88,8 @@
     * [Cell Array](https://www.mathworks.com/help/matlab/cell-arrays.html)
     * [Table](https://www.mathworks.com/help/matlab/ref/table.html)
   * [Toolboxes](https://www.mathworks.com/help/thingspeak/matlab-toolbox-access.html)
+
+### [Week 10](https://github.com/CS2613-FA2021/journal-entries-nsevans/wiki/Matlab/#journal-entry---tenth-week)
+  * [k-Nearest Neighbours](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm)
+  * [Memory Allocation](https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html)
+  * [MEX](https://www.mathworks.com/help/matlab/call-mex-file-functions.html)
